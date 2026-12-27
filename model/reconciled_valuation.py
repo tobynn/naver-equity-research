@@ -50,7 +50,7 @@ margin = [.145, .150, .155, .160, .160]
 da = [1250, 1400, 1510, 1580, 1630]
 capex = [1900, 1850, 1800, 1750, 1700]  # existing operator perimeter; excludes SPV GPU
 nwc = [100, 110, 110, 105, 95]
-noncontrolling_cash = [100]*5 # annual NCI distributions; proxy, not book NCI deduction
+noncontrolling_cash = [100]*5 # OTHER subsidiaries' annual NCI outflow; excludes Greeninfra
 ai_sales = [300, 600, 850, 1000, 1100]  # illustrative; no published delivery schedule
 ai_other_cost_share = .15
 
