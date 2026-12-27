@@ -1,0 +1,13 @@
+metric,period,value,unit,scope,source
+revenue,2026Q3,3472.365,KRW_bn,consolidated,https://www.navercorp.com/investment/financialStatements
+operating_profit,2026Q3,451.306,KRW_bn,consolidated,https://www.navercorp.com/investment/financialStatements
+revenue,2026_9M,10102.181,KRW_bn,consolidated,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261113001140
+operating_profit,2026_9M,1513.373,KRW_bn,consolidated,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261113001140
+controlling_net_income,2026_9M,1383.470,KRW_bn,consolidated,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261113001140
+operating_cash_flow,2026_9M,1882.388,KRW_bn,consolidated,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261113001140
+controlling_equity,2026Q3,27559.689,KRW_bn,consolidated,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261113001140
+associate_book_value,2026Q3,15881.717,KRW_bn,consolidated,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261113001140
+A_holdings_book_value,2026Q3,13626.144,KRW_bn,consolidated,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261113001140
+company_defined_net_cash,2026Q3,1974.9,KRW_bn,financial_cash_excluded_leases_not_deducted,https://file.alphasquare.co.kr/media/pdfs/company-ir/20261112NAVER_2026%EB%85%84_3%EB%B6%84%EA%B8%B0_%EC%8B%A4%EC%A0%81.pdf
+close_price,2026-12-24,158800,KRW,KRX_close,https://kerndot.com/stock/035420
+new_shares_NVIDIA,2026-11-06,6558435,shares,issued,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216801757
