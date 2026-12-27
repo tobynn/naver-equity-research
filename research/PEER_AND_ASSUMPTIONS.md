@@ -12,7 +12,9 @@
 | Coupang | 국내 이커머스 배송·풀필먼트 투입과 고객 경험 | 직접매입 매출과 플랫폼 순액 매출, 미국 회계·상장 | 물류 경제성 참고. 전사 PER 제외 |
 | WEBTOON Entertainment | 글로벌 웹툰 과금·광고와 제작비 | 네이버 연결 자회사·외부 지분, 현금소모 및 적자 구간 | 콘텐츠 사업 참고. 연결 DCF와 별도 가치 중복 금지 |
 
-관측 PER 평균을 계산하려면 먼저 동일 거래일 종가와 희석주식수, 동일 회계기간의 순이익 및 지배주주 EPS, 순현금과 지분법 손익을 모아야 한다. 투자자산과 비지배지분의 차이를 합리적으로 조정할 수 없는 현재는 숫자를 만들어 넣지 않는다. 이론 PER은 모델 가정에 기반한 참고값이며 관측 peer PER이 아니다. [LY 주주구성](https://www.lycorp.co.jp/en/ir/stock/info.html) · [Alphabet 3분기](https://abc.xyz/investor/news/news-details/2026/Alphabet-Announces-Third-Quarter-2026-Results-2026-FCcqxfIfmh/)
+카카오의 2026년 12월 24일 종가 30,850원을 대신증권이 11월 초 제시한 2027년 지배주주 EPS 2,155원으로 나누면 약 14.32배다. 주가 기준일과 전망 작성일이 다르므로 12월 24일의 동시점 컨센서스 PER이 아니다. 11월 발표 이후 전망 갱신과 사업 분할, EPS 산출 주식 수를 확인하지 못한 단일 기관의 참고 배수다. 주가와 이익을 해당 날짜에 맞춰 제공한 원자료를 구한 뒤 다시 산정한다. [12월 24일 종가](https://chartscope.co.kr/stock/035720/) · [대신증권 보고서](https://file.alphasquare.co.kr/media/pdfs/market-report/%EC%B9%B4%EC%B9%B4%EC%98%A4%EC%84%B1%EC%9E%A5%EA%B3%BC20261106%EB%8C%80%EC%8B%A0%EC%A6%9D%EA%B6%8C.pdf)
+
+관측 PER 평균을 계산하려면 동일 거래일 종가와 희석주식수, 동일 회계기간의 순이익 및 지배주주 EPS, 순현금과 지분법 손익을 모아야 한다. 투자자산과 비지배지분의 차이를 합리적으로 조정할 수 없는 현재는 관측 배수를 최종 목표가에 적용하지 않는다. 이론 PER은 모델 가정에 기반한 참고값이며 관측 peer PER이 아니다. [LY 주주구성](https://www.lycorp.co.jp/en/ir/stock/info.html) · [Alphabet 3분기](https://abc.xyz/investor/news/news-details/2026/Alphabet-Announces-Third-Quarter-2026-Results-2026-FCcqxfIfmh/)
 
 ## 전망치와 가정의 성격
 
