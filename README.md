@@ -9,6 +9,7 @@
 | 구성 | 내용 |
 |---|---|
 | [전체 보고서](report/FINAL_REPORT.md) | 산업·사업부별 매출과 비용·AI 투자·재무·DCF·RIM·PER |
+| [블로그 원고 초안](report/BLOG_DRAFT.txt) | 기존 글과 다른 관점으로 정리한 설명문. 밸류에이션 검증 전 원고 |
 | [비교기업과 입력 가정](research/PEER_AND_ASSUMPTIONS.md) | 비교기업 선정·제외 이유, 모델 가정의 근거와 후속 확인 항목 |
 | [공시 실제치와 출처](data/actuals_sources.csv) | 3분기 매출·현금흐름·지분과 주식 수 기준 |
 | [재현 가능한 계산 코드](model/valuation.py) | Python 표준 라이브러리로 DCF·RIM·이론 PER 재계산 |
