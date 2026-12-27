@@ -1,0 +1,270 @@
+{
+  "pricing_date": "2026-12-24",
+  "valuation_date": "2026-12-31, estimated",
+  "price_won": 158500,
+  "shares_proxy": 156448814,
+  "bridge": {
+    "q4_cfo_bn": 830.6115455009999,
+    "q4_capex_bn": 500.0,
+    "q4_other_outflow_bn": 250.0,
+    "net_cash_yearend_bn": 1812.990503001,
+    "q4_parent_net_income_bn": 410.53,
+    "parent_book_yearend_bn": 29311.418567737
+  },
+  "cases": {
+    "bear": {
+      "dcf_won": 198889.52377128857,
+      "rim_won": 198889.52377128863,
+      "difference_won": 4.650695283751672e-11,
+      "operating_value_bn": 21356.33544062202,
+      "pv_terminal_bn": 15797.15505676846,
+      "net_cash_bn": 1312.990503001,
+      "ly_gross_bn": 9457.813170412912,
+      "ly_net_proxy_bn": 7093.359877809684,
+      "other_associates_proxy_bn": 1353.3442896102001,
+      "yearend_book_bn": 29311.418567737,
+      "synthetic_book_start_bn": 12116.710740719001,
+      "synthetic_book_end_bn": 14266.710740719001,
+      "terminal_owner_income_bn": 2264.7784828036893,
+      "terminal_cash_bn": 1908.110714285714,
+      "terminal_synthetic_roe": 0.15874566492329056,
+      "per_forward_eps_won": 10065.592443545145,
+      "forecast": [
+        {
+          "year": 2027,
+          "operating_revenue_bn": 15400,
+          "ai_revenue_bn": 195.0,
+          "ai_supplier_fee_bn": 165.75,
+          "ai_other_cost_bn": 29.25,
+          "owner_income_bn": 1574.75,
+          "owner_cashflow_bn": 824.75,
+          "opening_synthetic_book_bn": 12116.710740719001,
+          "residual_income_bn": 363.0789259280998,
+          "closing_synthetic_book_bn": 12866.710740719001
+        },
+        {
+          "year": 2028,
+          "operating_revenue_bn": 16710,
+          "ai_revenue_bn": 390.0,
+          "ai_supplier_fee_bn": 331.5,
+          "ai_other_cost_bn": 58.5,
+          "owner_income_bn": 1779.875,
+          "owner_cashflow_bn": 1219.875,
+          "opening_synthetic_book_bn": 12866.710740719001,
+          "residual_income_bn": 493.2039259280998,
+          "closing_synthetic_book_bn": 13426.710740719001
+        },
+        {
+          "year": 2029,
+          "operating_revenue_bn": 17880,
+          "ai_revenue_bn": 552.5,
+          "ai_supplier_fee_bn": 469.625,
+          "ai_other_cost_bn": 82.875,
+          "owner_income_bn": 1978.5500000000002,
+          "owner_cashflow_bn": 1578.5500000000002,
+          "opening_synthetic_book_bn": 13426.710740719001,
+          "residual_income_bn": 635.8789259281,
+          "closing_synthetic_book_bn": 13826.710740719001
+        },
+        {
+          "year": 2030,
+          "operating_revenue_bn": 18950,
+          "ai_revenue_bn": 650.0,
+          "ai_supplier_fee_bn": 552.5,
+          "ai_other_cost_bn": 97.5,
+          "owner_income_bn": 2174.0,
+          "owner_cashflow_bn": 1899.0,
+          "opening_synthetic_book_bn": 13826.710740719001,
+          "residual_income_bn": 791.3289259280998,
+          "closing_synthetic_book_bn": 14101.710740719001
+        },
+        {
+          "year": 2031,
+          "operating_revenue_bn": 19900,
+          "ai_revenue_bn": 715.0,
+          "ai_supplier_fee_bn": 607.75,
+          "ai_other_cost_bn": 107.25,
+          "owner_income_bn": 2288.0,
+          "owner_cashflow_bn": 2123.0,
+          "opening_synthetic_book_bn": 14101.710740719001,
+          "residual_income_bn": 877.8289259280998,
+          "closing_synthetic_book_bn": 14266.710740719001
+        }
+      ]
+    },
+    "base": {
+      "dcf_won": 219720.73771267774,
+      "rim_won": 219720.7377126778,
+      "difference_won": 4.650695283751672e-11,
+      "operating_value_bn": 22718.458075687933,
+      "pv_terminal_bn": 16847.288244392257,
+      "net_cash_bn": 1812.990503001,
+      "ly_gross_bn": 9457.813170412912,
+      "ly_net_proxy_bn": 8039.141194850975,
+      "other_associates_proxy_bn": 1804.4590528136005,
+      "yearend_book_bn": 29311.418567737,
+      "synthetic_book_start_bn": 11616.710740719001,
+      "synthetic_book_end_bn": 13766.710740719001,
+      "terminal_owner_income_bn": 2379.1222328036893,
+      "terminal_cash_bn": 2034.954464285714,
+      "terminal_synthetic_roe": 0.17281704232854633,
+      "per_forward_eps_won": 10281.317952336794,
+      "forecast": [
+        {
+          "year": 2027,
+          "operating_revenue_bn": 15400,
+          "ai_revenue_bn": 300.0,
+          "ai_supplier_fee_bn": 210.0,
+          "ai_other_cost_bn": 45.0,
+          "owner_income_bn": 1608.5,
+          "owner_cashflow_bn": 858.5,
+          "opening_synthetic_book_bn": 11616.710740719001,
+          "residual_income_bn": 446.8289259280998,
+          "closing_synthetic_book_bn": 12366.710740719001
+        },
+        {
+          "year": 2028,
+          "operating_revenue_bn": 16710,
+          "ai_revenue_bn": 600.0,
+          "ai_supplier_fee_bn": 420.0,
+          "ai_other_cost_bn": 90.0,
+          "owner_income_bn": 1847.375,
+          "owner_cashflow_bn": 1287.375,
+          "opening_synthetic_book_bn": 12366.710740719001,
+          "residual_income_bn": 610.7039259280998,
+          "closing_synthetic_book_bn": 12926.710740719001
+        },
+        {
+          "year": 2029,
+          "operating_revenue_bn": 17880,
+          "ai_revenue_bn": 850.0,
+          "ai_supplier_fee_bn": 595.0,
+          "ai_other_cost_bn": 127.5,
+          "owner_income_bn": 2074.175,
+          "owner_cashflow_bn": 1674.1750000000002,
+          "opening_synthetic_book_bn": 12926.710740719001,
+          "residual_income_bn": 781.5039259281,
+          "closing_synthetic_book_bn": 13326.710740719001
+        },
+        {
+          "year": 2030,
+          "operating_revenue_bn": 18950,
+          "ai_revenue_bn": 1000.0,
+          "ai_supplier_fee_bn": 700.0,
+          "ai_other_cost_bn": 150.0,
+          "owner_income_bn": 2286.5,
+          "owner_cashflow_bn": 2011.5,
+          "opening_synthetic_book_bn": 13326.710740719001,
+          "residual_income_bn": 953.8289259280998,
+          "closing_synthetic_book_bn": 13601.710740719001
+        },
+        {
+          "year": 2031,
+          "operating_revenue_bn": 19900,
+          "ai_revenue_bn": 1100.0,
+          "ai_supplier_fee_bn": 770.0,
+          "ai_other_cost_bn": 165.0,
+          "owner_income_bn": 2411.75,
+          "owner_cashflow_bn": 2246.75,
+          "opening_synthetic_book_bn": 13601.710740719001,
+          "residual_income_bn": 1051.5789259280998,
+          "closing_synthetic_book_bn": 13766.710740719001
+        }
+      ]
+    },
+    "bull": {
+      "dcf_won": 241277.49387255142,
+      "rim_won": 241277.49387255148,
+      "difference_won": 4.650695283751672e-11,
+      "operating_value_bn": 24194.09093034267,
+      "pv_terminal_bn": 17984.932530984704,
+      "net_cash_bn": 2312.990503001,
+      "ly_gross_bn": 9457.813170412912,
+      "ly_net_proxy_bn": 8984.922511892266,
+      "other_associates_proxy_bn": 2255.5738160170004,
+      "yearend_book_bn": 29311.418567737,
+      "synthetic_book_start_bn": 11116.710740719001,
+      "synthetic_book_end_bn": 13266.710740719001,
+      "terminal_owner_income_bn": 2504.0362953036893,
+      "terminal_cash_bn": 2172.368526785714,
+      "terminal_synthetic_roe": 0.18874582737514187,
+      "per_forward_eps_won": 10515.020586861081,
+      "forecast": [
+        {
+          "year": 2027,
+          "operating_revenue_bn": 15400,
+          "ai_revenue_bn": 375.0,
+          "ai_supplier_fee_bn": 225.0,
+          "ai_other_cost_bn": 56.25,
+          "owner_income_bn": 1645.0625,
+          "owner_cashflow_bn": 895.0625,
+          "opening_synthetic_book_bn": 11116.710740719001,
+          "residual_income_bn": 533.3914259280998,
+          "closing_synthetic_book_bn": 11866.710740719001
+        },
+        {
+          "year": 2028,
+          "operating_revenue_bn": 16710,
+          "ai_revenue_bn": 750.0,
+          "ai_supplier_fee_bn": 450.0,
+          "ai_other_cost_bn": 112.5,
+          "owner_income_bn": 1920.5,
+          "owner_cashflow_bn": 1360.5,
+          "opening_synthetic_book_bn": 11866.710740719001,
+          "residual_income_bn": 733.8289259280998,
+          "closing_synthetic_book_bn": 12426.710740719001
+        },
+        {
+          "year": 2029,
+          "operating_revenue_bn": 17880,
+          "ai_revenue_bn": 1062.5,
+          "ai_supplier_fee_bn": 637.5,
+          "ai_other_cost_bn": 159.375,
+          "owner_income_bn": 2177.76875,
+          "owner_cashflow_bn": 1777.7687500000002,
+          "opening_synthetic_book_bn": 12426.710740719001,
+          "residual_income_bn": 935.0976759281,
+          "closing_synthetic_book_bn": 12826.710740719001
+        },
+        {
+          "year": 2030,
+          "operating_revenue_bn": 18950,
+          "ai_revenue_bn": 1250.0,
+          "ai_supplier_fee_bn": 750.0,
+          "ai_other_cost_bn": 187.5,
+          "owner_income_bn": 2408.375,
+          "owner_cashflow_bn": 2133.375,
+          "opening_synthetic_book_bn": 12826.710740719001,
+          "residual_income_bn": 1125.7039259280998,
+          "closing_synthetic_book_bn": 13101.710740719001
+        },
+        {
+          "year": 2031,
+          "operating_revenue_bn": 19900,
+          "ai_revenue_bn": 1375.0,
+          "ai_supplier_fee_bn": 825.0,
+          "ai_other_cost_bn": 206.25,
+          "owner_income_bn": 2545.8125,
+          "owner_cashflow_bn": 2380.8125,
+          "opening_synthetic_book_bn": 13101.710740719001,
+          "residual_income_bn": 1235.6414259280998,
+          "closing_synthetic_book_bn": 13266.710740719001
+        }
+      ]
+    }
+  },
+  "discount_sensitivity_won": {
+    "9": 243230.73933379783,
+    "10": 219720.73771267774,
+    "11": 201759.26748850202
+  },
+  "fixed_cost_stress_won": 214268.94168233586,
+  "peer": {
+    "kakao_price_20261224": 30900,
+    "kakao_eps_2027_nov_forecast": 2155,
+    "dated_reference_per": 14.338747099767982,
+    "naver_eps_mirae_2027_20261112": 11951,
+    "naver_forward_per": 13.262488494686638,
+    "unadjusted_whole_company_peer_won": 171362.36658932714
+  }
+}
