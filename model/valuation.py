@@ -1,4 +1,6 @@
-"""Illustrative NAVER operating DCF, residual-income and justified PER.
+"""ARCHIVED: earlier assumptions; use reconciled_valuation.py instead.
+
+Illustrative NAVER operating DCF, residual-income and justified PER.
 
 KRW bn unless noted. The 2026 year-end bridge is incomplete. See the report.
 Run with: python3 model/valuation.py
