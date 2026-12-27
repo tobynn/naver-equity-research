@@ -9,5 +9,5 @@ controlling_equity,2026Q3,27559.689,KRW_bn,consolidated,https://dart.fss.or.kr/d
 associate_book_value,2026Q3,15881.717,KRW_bn,consolidated,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261113001140
 A_holdings_book_value,2026Q3,13626.144,KRW_bn,consolidated,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261113001140
 company_defined_net_cash,2026Q3,1974.9,KRW_bn,financial_cash_excluded_leases_not_deducted,https://www.navercorp.com/api/article/read/5424bdee-8b0f-4f03-b38f-a308a9381eb9/3Q26_Naver_Earnings_KOR_vF.pdf
-close_price,2026-12-24,158800,KRW,KRX_close,https://kerndot.com/stock/035420
+close_price,2026-12-24,158500,KRW,KRX_regular_close,https://kind.krx.co.kr/common/stockprices.do?isurCd=03542&method=searchStockPricesMain
 new_shares_NVIDIA,2026-11-06,6558435,shares,issued,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216801757
