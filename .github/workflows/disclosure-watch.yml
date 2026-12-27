@@ -3,6 +3,7 @@ name: DART earnings disclosure watch
 on:
   schedule:
     # 08:20 KST on weekdays. GitHub may delay scheduled runs.
+    # The detection step runs only when this repository has DART_API_KEY.
     - cron: "20 23 * * 0-4"
   workflow_dispatch:
   push:
